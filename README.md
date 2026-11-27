@@ -35,6 +35,7 @@ https://raw.githubusercontent.com/lyudolf/us-electricity-rates/main/data/electri
 | `avg_monthly_kwh` | Average kWh per residential customer per month over the same 12 months |
 | `avg_monthly_bill_usd` | Average monthly bill over the same 12 months, in dollars |
 | `rate_change_1y_pct`, `rate_change_5y_pct` | Change in the 12-month average rate compared with one and five years earlier, in percent |
+| `rate_change_5y_after_inflation_pct` | The 5-year change with consumer prices overall taken out (BLS CPI-U, all items, averaged over the same 12-month windows), in percent |
 | `period_end` | Last month included (YYYY-MM) |
 | `source` | Data source |
 
