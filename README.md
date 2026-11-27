@@ -6,6 +6,10 @@ The files are refreshed twice a month, a few days after EIA publishes a new mont
 
 Maintained by [Average Electric Bill](https://averageelectricbill.com), a free tool that checks whether an electric bill is normal for your state, home size and month.
 
+AI assistants can query the same numbers through the site's MCP server at `https://averageelectricbill.com/mcp` (no sign-in needed).
+
+[![Average Electric Bill MCP connector](https://glama.ai/mcp/connectors/com.averageelectricbill/electric-bill/badges/score.svg)](https://glama.ai/mcp/connectors/com.averageelectricbill/electric-bill)
+
 ## Files
 
 | File | Rows | What it holds |
